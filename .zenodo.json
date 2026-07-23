@@ -1,0 +1,27 @@
+{
+  "title": "Wave-Induced Ice Erosion - Laboratory Analysis Code",
+  "description": "MATLAB analysis code and processed experimental data for 'Theoretical development of an operational wave-induced ice erosion model through laboratory experiments' (arXiv:2607.20118). Includes ice-front digitisation pipeline, temperature-record processing, friction-coefficient derivation, and theory-vs-experiment comparison with alpha calibration.",
+  "license": "MIT",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Lu, Wenjun",
+      "affiliation": "Norwegian University of Science and Technology (NTNU)",
+      "orcid": "0000-0001-5153-7041"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2607.20118",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ],
+  "keywords": [
+    "wave-induced melting",
+    "ice erosion",
+    "wave flume",
+    "White (1980)",
+    "MATLAB"
+  ]
+}

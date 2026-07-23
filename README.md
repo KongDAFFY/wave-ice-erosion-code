@@ -1,5 +1,7 @@
 # Wave-Induced Ice Erosion — Laboratory Analysis Code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21512504.svg)](https://doi.org/10.5281/zenodo.21512504)
+
 Companion code and processed data for:
 
 > **Theoretical development of an operational wave-induced ice erosion model through laboratory experiments**
@@ -80,9 +82,8 @@ for scaling; time-label offset for Test 2).
 
 ## Citation
 
-If you use this code or data, please cite the paper above. A citable
-archive of this repository is available via Zenodo: DOI to be added upon
-release.
+If you use this code or data, please cite the paper above and the archived
+repository: https://doi.org/10.5281/zenodo.21512504
 
 ## License
 
